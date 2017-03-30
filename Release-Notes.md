@@ -1,3 +1,7 @@
+### 2.0.3
+* [24](/ipjohnson/SimpleFixture/issues/24) - Fix for abstract classes with public constructors
+* [25](/ipjohnson/SimpleFixture/issues/25) - Add support for non public constructors
+
 ### 2.0.2
 * [21](/ipjohnson/SimpleFixture/issues/21) - Upgrade versions for FakeItEasy, Moq, NSubstitute and xUnit.
 * [22](/ipjohnson/SimpleFixture/issues/22) - Add ExportAttribute
