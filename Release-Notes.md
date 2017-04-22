@@ -1,6 +1,9 @@
-### 2.0.3
+### 3.0.0
+* This release upgrades the projects to VS 2017 and simplify references
 * [24](/ipjohnson/SimpleFixture/issues/24) - Fix for abstract classes with public constructors
 * [25](/ipjohnson/SimpleFixture/issues/25) - Add support for non public constructors
+* [26](/ipjohnson/SimpleFixture/issues/26) - Add support for the new mstest framework
+* [28](/ipjohnson/SimpleFixture/issues/28) - Change netstandard 1.0 target to use NETStandard.Library 1.6.0
 
 ### 2.0.2
 * [21](/ipjohnson/SimpleFixture/issues/21) - Upgrade versions for FakeItEasy, Moq, NSubstitute and xUnit.
