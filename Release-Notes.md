@@ -4,6 +4,7 @@
 * [25](/ipjohnson/SimpleFixture/issues/25) - Add support for non public constructors
 * [26](/ipjohnson/SimpleFixture/issues/26) - Add support for the new mstest framework
 * [28](/ipjohnson/SimpleFixture/issues/28) - Change netstandard 1.0 target to use NETStandard.Library 1.6.0
+* [29](/ipjohnson/SimpleFixture/issues/29) - xUnit parameters default to Locate vs Generate
 
 ### 2.0.2
 * [21](/ipjohnson/SimpleFixture/issues/21) - Upgrade versions for FakeItEasy, Moq, NSubstitute and xUnit.
