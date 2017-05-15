@@ -1,3 +1,6 @@
+### 3.0.1
+* [30](/ipjohnson/SimpleFixture/issues/30) - Retarget SimpleFixture.NSubstitute to 1.3
+
 ### 3.0.0
 * This release upgrades the projects to VS 2017 and simplify references
 * [24](/ipjohnson/SimpleFixture/issues/24) - Fix for abstract classes with public constructors
