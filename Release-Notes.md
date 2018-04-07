@@ -1,3 +1,9 @@
+### 3.0.3
+* [32](/ipjohnson/SimpleFixture/issues/32) - Add override for AttributeHelper.GetData method
+
+### 3.0.2
+* [12](/ipjohnson/SimpleFixture/issues/12) - Make attributes use interfaces
+
 ### 3.0.1
 * [30](/ipjohnson/SimpleFixture/issues/30) - Retarget SimpleFixture.NSubstitute to 1.3
 
