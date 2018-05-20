@@ -1,3 +1,6 @@
+### 3.0.4
+* [33](/ipjohnson/SimpleFixture/issues/33) - Add Source Link support
+
 ### 3.0.3
 * [32](/ipjohnson/SimpleFixture/issues/32) - Add override for AttributeHelper.GetData method
 
