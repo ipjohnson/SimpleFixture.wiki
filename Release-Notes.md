@@ -1,3 +1,9 @@
+### 3.0.5
+* [34](/ipjohnson/SimpleFixture/issues/34) - Upgrade NSubstitute version
+* [35](/ipjohnson/SimpleFixture/issues/35) - upgrade Moq version
+* [36](/ipjohnson/SimpleFixture/issues/36) - upgrade FakeItEasy version
+
+
 ### 3.0.4
 * [33](/ipjohnson/SimpleFixture/issues/33) - Add Source Link support
 
